@@ -1,5 +1,5 @@
-## This is the page dedicated to how create a configuration file by hand
-### How to specify the injection type
+# This is the page dedicated to how create a configuration file by hand
+## How to specify the injection type
 First you have to specify the injection type as field test `"Injection Type"`
 
 ```json
@@ -10,6 +10,8 @@ First you have to specify the injection type as field test `"Injection Type"`
 
 * "1" is url injection type
 * "2" is webdriver injection type (not supported yet)
+
+## Url configuration file
 
 ### How to give name to configuration
 This field is optional, but if you want to set it, just add this:
