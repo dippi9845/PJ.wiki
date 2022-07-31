@@ -1,4 +1,5 @@
 ## This is the page dedicated to how create a configuration file by hand
+### How to specify the injection type
 First you have to specify the injection type as field test `"Injection Type"`
 
 ```json
