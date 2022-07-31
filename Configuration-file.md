@@ -50,3 +50,12 @@ This is another way to specify the payloads to use. If you don't wat to put hte 
     "Payload File Separetor" : "\n"
 }
 ```
+
+so the injector thinks that every file is like this
+```
+payload1skjhbshkfvsh
+payload2sdjbfhsqd
+klfdshgjbfhds
+```
+where every line is a pyload to inject
+
