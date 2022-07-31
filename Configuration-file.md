@@ -35,4 +35,15 @@ This is a way to speficy the payloads to inject. if you want to put payloads ins
 ```
 
 ### Link payload file 
-This is another way to specify the payloads to use. If you don't wat to put hte payloads inside the configuration file you can link files by giving a path for each one, and the 
+This is another way to specify the payloads to use. If you don't wat to put hte payloads inside the configuration file you can link files by giving a path for each one, and you can specify the separetor for each pyloads, default is newline, but if you have a file of payloads with a different separetor for each peyload you can specify it.
+
+```json
+{
+    "Payload Files" : [
+        "pl/Payload1.txt",
+        "path/Payload2.txt",
+        "../../Payload3.txt",
+    ],
+    "Payload File Separetor" : "\n"
+}
+```
